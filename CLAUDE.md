@@ -4,11 +4,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-A face recognition system built around the **ORL (Olivetti Research Laboratory) face database** — 40 subjects × 10 grayscale PGM images each (92×112 px, 8-bit). The technical specification lives in `docs/Face Recognition.pdf`. This is a Python project (evidenced by `.gitignore`) in early development; source code has not yet been added.
+A face recognition system built around the **AT&T face database** — 40 subjects × 10 grayscale PGM images each (92×112 px, 8-bit). The technical specification lives in `docs/Face Recognition.pdf`. This is a Python project (evidenced by `.gitignore`) in early development; source code has not yet been added.
 
 ## Dataset
 
-`dataset/` contains the ORL face database organized as:
+`dataset/` contains the AT&T face database organized as:
+
 ```
 dataset/sX/Y.pgm   # X = subject 1–40, Y = image 1–10
 ```
@@ -18,6 +19,7 @@ Images vary in lighting, facial expression (open/closed eyes, smiling), and faci
 ## Development Setup
 
 No `requirements.txt` or `pyproject.toml` exists yet. When adding dependencies, common libraries for this domain include:
+
 - `numpy`, `opencv-python` or `Pillow` for image loading/processing
 - `scikit-learn` for classical ML approaches (PCA/Eigenfaces, LDA, SVM)
 - `torch` / `tensorflow` for deep learning approaches
